@@ -1,0 +1,49 @@
+[etl]
+company = "yourcompany"
+readers = 32
+html_parser = "auto"
+early_text_tokens = 800
+start_url = "https://www.example.com"
+crawl_max_pages = 10000
+crawl_max_depth = 5
+crawl_workers = 24
+crawl_delay = 0.0
+crawl_include_query = false
+crawl_no_robots = false
+# ensure_phrases = ["Your Important Phrase"]
+
+[extractor]
+model = "sentence-transformers/all-MiniLM-L6-v2"
+batch = 384
+top_n = 25
+ngram_min = 1
+ngram_max = 5
+vec_max_features = 300
+vec_max_df = 1.0
+diversity = 0.7
+min_doc_chars = 200
+pos_filter = "none"
+pos_max_len = 5
+keep_stopwords = true
+pre_trim_tokens = 400
+aggressive_stopwords = true
+mmr_preselect = 50
+mmr_preselect_multiplier = 5
+cand_batch = 2048
+doc_embed_batch = 512
+cand_prefilter_top_k = 200
+use_corpus_cache = false
+format = "jsonl"
+
+[topics]
+out = "out/topics"
+use_keywords = true
+embedding_model = "all-MiniLM-L6-v2"
+limit = 5000
+min_df = 3
+per_seed = 7
+min_sim = 0.35
+min_topic_size = 25
+diversity = 0.4
+topics_per_class = false
+seed_source = "keywords" # keywords | nav

@@ -1,0 +1,60 @@
+# Virtual environments
+.venv/
+venv/
+.rvenv/
+env/
+ENV/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Testing & coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# AI agent files
+CLAUDE.md
+AGENTS.md
+.claude/
+
+# Environment / secrets
+.env
+config.toml
+
+# Generated output
+out/
+output/
+
+# Logs
+logs/
+*.log
+
+# Spreadsheets & office temp files
+*.xlsx
+~$*.xlsx
+*.docx
+~$*.docx
+
+# OS
+Thumbs.db
+.DS_Store
+desktop.ini
